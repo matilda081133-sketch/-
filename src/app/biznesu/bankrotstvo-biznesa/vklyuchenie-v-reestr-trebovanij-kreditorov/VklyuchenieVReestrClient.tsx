@@ -142,7 +142,7 @@ export default function VklyuchenieVReestrClient() {
     },
     {
       title: 'Анализ документов по требованию',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -155,7 +155,7 @@ export default function VklyuchenieVReestrClient() {
     },
     {
       title: 'Заявление о включении в реестр',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -168,7 +168,7 @@ export default function VklyuchenieVReestrClient() {
     },
     {
       title: 'Отзыв на возражения',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -181,12 +181,12 @@ export default function VklyuchenieVReestrClient() {
     },
     {
       title: 'Представительство по требованию',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [
         'До 3 заседаний первой инстанции',
-        'Следующее заседание — от 15 000 ₽'
+        'Следующее заседание — от 20 000 ₽'
       ],
       exclusions: 'Жалобы и участие в собраниях отдельно',
       buttonText: 'Защитить требование',

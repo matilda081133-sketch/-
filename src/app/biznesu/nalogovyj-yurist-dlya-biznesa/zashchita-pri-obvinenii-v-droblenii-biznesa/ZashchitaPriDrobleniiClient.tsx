@@ -169,7 +169,7 @@ export default function ZashchitaPriDrobleniiClient() {
     },
     {
       title: 'Анализ материалов о дроблении',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -201,13 +201,13 @@ export default function ZashchitaPriDrobleniiClient() {
     },
     {
       title: 'Представительство в арбитраже',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [
         'До трёх заседаний первой инстанции'
       ],
-      exclusions: 'Дополнительные заседания от 15 000 ₽; заявление, экспертиза и следующие инстанции отдельно',
+      exclusions: 'Дополнительные заседания от 20 000 ₽; заявление, экспертиза и следующие инстанции отдельно',
       buttonText: 'Обсудить защиту в суде',
       buttonHref: '#form'
     }

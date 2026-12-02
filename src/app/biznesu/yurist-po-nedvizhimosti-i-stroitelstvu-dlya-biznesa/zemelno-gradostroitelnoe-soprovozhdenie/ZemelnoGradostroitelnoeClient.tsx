@@ -195,7 +195,7 @@ export default function ZemelnoGradostroitelnoeClient() {
     },
     {
       title: 'Участие в государственном органе',
-      price: '15 000 ₽',
+      price: '20 000 ₽',
       priceUnit: 'до 4 часов',
       popular: false,
       features: [

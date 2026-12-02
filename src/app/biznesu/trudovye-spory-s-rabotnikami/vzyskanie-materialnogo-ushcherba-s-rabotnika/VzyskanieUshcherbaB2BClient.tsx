@@ -286,7 +286,7 @@ export default function VzyskanieUshcherbaB2BClient() {
     },
     {
       title: 'Иск о возмещении ущерба',
-      price: 'от 10 000 ₽',
+      price: 'от 15 000 ₽',
       priceUnit: 'за один документ',
       popular: false,
       features: [
@@ -299,12 +299,12 @@ export default function VzyskanieUshcherbaB2BClient() {
     },
     {
       title: 'Представительство работодателя',
-      price: 'от 40 000 ₽',
+      price: 'от 50 000 ₽',
       priceUnit: 'до трёх заседаний',
       popular: false,
       features: [
         'До трёх заседаний первой инстанции',
-        'Каждое следующее заседание — от 10 000 ₽'
+        'Каждое следующее заседание — от 15 000 ₽'
       ],
       exclusions: 'Процессуальные документы отдельно',
       buttonText: 'Поручить дело',

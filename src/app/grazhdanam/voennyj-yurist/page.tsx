@@ -672,7 +672,7 @@ export default function VoennyjYuristPage() {
             title: 'Представительство в ведомстве или комиссии',
             subtitle: 'Личное участие юриста в одном согласованном мероприятии.',
             popular: false,
-            price: 'от 15 000 ₽',
+            price: '20 000 ₽',
             priceUnit: 'до 4 часов участия',
             features: [
               { name: 'Подготовка в пределах переданных материалов', value: 'Включено' },

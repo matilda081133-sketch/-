@@ -174,7 +174,7 @@ export default function ArendaKommercheskayaClient() {
     },
     {
       title: 'Протокол разногласий по аренде',
-      price: 'от 15 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за один документ',
       popular: false,
       features: [
@@ -194,7 +194,7 @@ export default function ArendaKommercheskayaClient() {
         'Один индивидуальный сложный договор',
         'Под объект и условия сторон'
       ],
-      exclusions: 'Акты, согласование с контрагентом и регистрация отдельно; типовой договор — от 10 000 ₽ по отдельной задаче',
+      exclusions: 'Акты, согласование с контрагентом и регистрация отдельно; типовой договор — от 15 000 ₽ по отдельной задаче',
       buttonText: 'Подготовить договор',
       buttonHref: '#form'
     },

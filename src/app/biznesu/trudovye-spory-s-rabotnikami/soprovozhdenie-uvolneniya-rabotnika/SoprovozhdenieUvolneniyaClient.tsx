@@ -303,12 +303,12 @@ export default function SoprovozhdenieUvolneniyaClient() {
     },
     {
       title: 'Защита работодателя в суде',
-      price: 'от 40 000 ₽',
+      price: 'от 50 000 ₽',
       priceUnit: 'до трёх заседаний',
       popular: false,
       features: [
         'До трёх заседаний первой инстанции',
-        'Следующее заседание — от 10 000 ₽'
+        'Следующее заседание — от 15 000 ₽'
       ],
       exclusions: 'Отзыв, встречные требования и участие в ГИТ отдельно',
       buttonText: 'Обсудить защиту',

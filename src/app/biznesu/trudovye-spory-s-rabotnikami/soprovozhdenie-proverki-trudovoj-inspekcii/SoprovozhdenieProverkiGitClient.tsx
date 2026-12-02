@@ -286,7 +286,7 @@ export default function SoprovozhdenieProverkiGitClient() {
     },
     {
       title: 'Участие при взаимодействии с ГИТ',
-      price: '15 000 ₽',
+      price: '20 000 ₽',
       priceUnit: 'до четырёх часов участия',
       popular: false,
       features: [

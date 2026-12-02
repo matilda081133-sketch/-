@@ -155,7 +155,7 @@ export default function OsparivanieSdelokBankrotstvoClient() {
     },
     {
       title: 'Анализ сделки и документов',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -168,7 +168,7 @@ export default function OsparivanieSdelokBankrotstvoClient() {
     },
     {
       title: 'Заявление об оспаривании сделки',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -181,7 +181,7 @@ export default function OsparivanieSdelokBankrotstvoClient() {
     },
     {
       title: 'Отзыв на заявление',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -194,12 +194,12 @@ export default function OsparivanieSdelokBankrotstvoClient() {
     },
     {
       title: 'Представительство по сделке',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [
         'До 3 заседаний первой инстанции',
-        'Следующее заседание — от 15 000 ₽'
+        'Следующее заседание — от 20 000 ₽'
       ],
       exclusions: 'Апелляция и кассация отдельно',
       buttonText: 'Поручить спор',

@@ -87,7 +87,7 @@ export default function UstanovlenieIOsparivanieOttsovstvaClient() {
     {
       title: 'Иск об установлении или оспаривании отцовства',
       subtitle: 'Подготовка одного искового заявления.',
-      price: 'от 10 000 ₽',
+      price: 'от 15 000 ₽',
       priceUnit: 'за один документ',
       features: [
         { name: 'подготовка искового заявления', value: '' },
@@ -101,14 +101,14 @@ export default function UstanovlenieIOsparivanieOttsovstvaClient() {
     {
       title: 'Представительство в суде',
       subtitle: 'Участие юриста в суде первой инстанции.',
-      price: 'от 40 000 ₽',
+      price: 'от 50 000 ₽',
       priceUnit: 'до 3 судебных заседаний',
       features: [
         { name: 'участие в предварительных заседаниях', value: '' },
         { name: 'участие в основных заседаниях', value: '' },
         { name: 'представление позиции клиента', value: '' }
       ],
-      exclusions: 'Иск, ходатайства и экспертиза не входят. Последующее заседание — от 10 000 ₽.',
+      exclusions: 'Иск, ходатайства и экспертиза не входят. Последующее заседание — от 15 000 ₽.',
       buttonText: 'Обсудить ведение дела',
       buttonHref: '#form'
     }

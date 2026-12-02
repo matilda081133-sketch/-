@@ -156,7 +156,7 @@ export default function OsparivanieReshenijFnsClient() {
   const pricingTiers: PricingTier[] = [
     {
       title: 'Анализ решения и перспектив',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -187,7 +187,7 @@ export default function OsparivanieReshenijFnsClient() {
     },
     {
       title: 'Заявление в арбитражный суд',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -199,13 +199,13 @@ export default function OsparivanieReshenijFnsClient() {
     },
     {
       title: 'Представительство в первой инстанции',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [
         'Участие до трёх судебных заседаний'
       ],
-      exclusions: 'Каждое дополнительное заседание от 15 000 ₽. Подготовка заявления, экспертиза и расходы отдельно',
+      exclusions: 'Каждое дополнительное заседание от 20 000 ₽. Подготовка заявления, экспертиза и расходы отдельно',
       buttonText: 'Обсудить судебную защиту',
       buttonHref: '#form'
     }
@@ -733,7 +733,7 @@ export default function OsparivanieReshenijFnsClient() {
         disclaimer={
           <div>
             <p style={{ margin: '0 0 10px 0', fontSize: '14px', lineHeight: 1.6, color: 'var(--color-deep-blue)', opacity: 0.9 }}>
-              <strong>Следующие инстанции:</strong> апелляционная жалоба на судебный акт — от 30 000 ₽, участие в судебной апелляции за один день — от 35 000 ₽; кассационная жалоба — от 50 000 ₽ (жалоба в УФНС — досудебная стадия, судебная апелляция — обжалование судебного акта).
+              <strong>Следующие инстанции:</strong> апелляционная жалоба на судебный акт — от 35 000 ₽, участие в судебной апелляции за один день — от 40 000 ₽; кассационная жалоба — от 50 000 ₽ (жалоба в УФНС — досудебная стадия, судебная апелляция — обжалование судебного акта).
             </p>
             <p style={{ margin: 0, fontSize: '13.5px', lineHeight: 1.55, color: 'var(--color-text-secondary)' }}>
               Итоговый состав работ, цена, расходы на экспертов и срочность согласуются до начала и закрепляются в договоре. Условия дополнительного вознаграждения при благоприятном исходе обсуждаются индивидуально при согласовании дела.

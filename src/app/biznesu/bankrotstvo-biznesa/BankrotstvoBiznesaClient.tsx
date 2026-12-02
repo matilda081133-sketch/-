@@ -211,7 +211,7 @@ export default function BankrotstvoBiznesaClient() {
         },
         {
           title: 'Правовой анализ банкротного дела',
-          price: 'от 30 000 ₽',
+          price: 'от 35 000 ₽',
           priceUnit: 'за анализ',
           popular: false,
           features: [
@@ -230,7 +230,7 @@ export default function BankrotstvoBiznesaClient() {
       tiers: [
         {
           title: 'Заявление или возражения в деле',
-          price: 'от 20 000 ₽',
+          price: 'от 25 000 ₽',
           priceUnit: 'за документ',
           popular: false,
           features: [
@@ -243,12 +243,12 @@ export default function BankrotstvoBiznesaClient() {
         },
         {
           title: 'Представительство в обособленном споре',
-          price: 'от 50 000 ₽',
+          price: 'от 65 000 ₽',
           priceUnit: 'до 3 заседаний',
           popular: false,
           features: [
             'Первая инстанция, до 3 заседаний',
-            'Каждое последующее заседание — от 15 000 ₽'
+            'Каждое последующее заседание — от 20 000 ₽'
           ],
           exclusions: 'Процессуальные документы отдельно',
           buttonText: 'Обсудить спор',

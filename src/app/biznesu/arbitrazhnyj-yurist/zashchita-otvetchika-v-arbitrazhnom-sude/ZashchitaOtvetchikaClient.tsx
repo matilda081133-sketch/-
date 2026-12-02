@@ -250,7 +250,7 @@ export default function ZashchitaOtvetchikaClient() {
     {
       title: 'Анализ иска и материалов',
       subtitle: 'Правовая оценка требований, проверка доказательств и определение стратегии защиты',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -266,7 +266,7 @@ export default function ZashchitaOtvetchikaClient() {
     {
       title: 'Отзыв на иск',
       subtitle: 'Один мотивированный процессуальный отзыв с доводами защиты и контррасчётом',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -282,7 +282,7 @@ export default function ZashchitaOtvetchikaClient() {
     {
       title: 'Встречный иск',
       subtitle: 'Самостоятельный встречный иск для зачёта встречных требований к истцу',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -298,7 +298,7 @@ export default function ZashchitaOtvetchikaClient() {
     {
       title: 'Представительство ответчика',
       subtitle: 'Судебное участие в заседаниях первой инстанции в согласованном объёме',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [
@@ -307,7 +307,7 @@ export default function ZashchitaOtvetchikaClient() {
         'Очное или дистанционное отстаивание позиции',
         'Протокольная фиксация возражений и контрдоводов'
       ],
-      exclusions: 'Письменные документы отдельно; последующее заседание — от 15 000 ₽',
+      exclusions: 'Письменные документы отдельно; последующее заседание — от 20 000 ₽',
       buttonText: 'Поручить защиту',
       buttonHref: '#form'
     }

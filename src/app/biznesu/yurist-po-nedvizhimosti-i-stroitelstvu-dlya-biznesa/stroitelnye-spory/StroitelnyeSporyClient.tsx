@@ -163,7 +163,7 @@ export default function StroitelnyeSporyClient() {
     },
     {
       title: 'Правовой анализ строительного спора',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -190,7 +190,7 @@ export default function StroitelnyeSporyClient() {
     },
     {
       title: 'Иск или отзыв в арбитражный суд',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за один документ',
       popular: false,
       features: [
@@ -203,12 +203,12 @@ export default function StroitelnyeSporyClient() {
     },
     {
       title: 'Представительство в первой инстанции',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [
         'До 3 заседаний по одному делу',
-        'Последующее заседание — от 15 000 ₽'
+        'Последующее заседание — от 20 000 ₽'
       ],
       exclusions: 'Письменные документы, экспертиза, апелляция и исполнение отдельно',
       buttonText: 'Поручить спор',

@@ -414,7 +414,7 @@ export default function ArbitrazhClient() {
     {
       title: 'Анализ материалов дела',
       subtitle: 'Проверка документов спора, правовая оценка доказательств и процессуальных рисков',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -430,7 +430,7 @@ export default function ArbitrazhClient() {
     {
       title: 'Иск или отзыв в арбитраж',
       subtitle: 'Один мотивированный процессуальный документ по выбранной стороне спора',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -446,7 +446,7 @@ export default function ArbitrazhClient() {
     {
       title: 'Представительство в первой инстанции',
       subtitle: 'Судебное участие в заседаниях первой инстанции в согласованном объёме',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [
@@ -455,14 +455,14 @@ export default function ArbitrazhClient() {
         'Личное или онлайн-отстаивание правовой позиции',
         'Протокольная фиксация возражений и контраргументов'
       ],
-      exclusions: 'Процессуальные документы отдельно; последующие заседания — от 15 000 ₽',
+      exclusions: 'Процессуальные документы отдельно; последующие заседания — от 20 000 ₽',
       buttonText: 'Обсудить представительство',
       buttonHref: '#form'
     },
     {
       title: 'Апелляционная жалоба',
       subtitle: 'Мотивированная жалоба на судебный акт суда первой инстанции',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [

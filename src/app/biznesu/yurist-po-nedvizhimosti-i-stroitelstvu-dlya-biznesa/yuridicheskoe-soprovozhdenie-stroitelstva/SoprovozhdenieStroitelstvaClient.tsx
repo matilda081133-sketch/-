@@ -179,7 +179,7 @@ export default function SoprovozhdenieStroitelstvaClient() {
     },
     {
       title: 'Протокол разногласий по подряду',
-      price: 'от 15 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за один документ',
       popular: false,
       features: [

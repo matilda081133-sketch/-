@@ -91,7 +91,7 @@ export default function LishenieIOgranichenieRoditelskihPravClient() {
     {
       title: 'Иск или возражение по родительским правам',
       subtitle: 'Подготовка одного процессуального документа.',
-      price: 'от 10 000 ₽',
+      price: 'от 15 000 ₽',
       priceUnit: 'за один документ',
       features: [
         { name: 'подготовка иска, заявления или отзыва', value: '' },
@@ -105,14 +105,14 @@ export default function LishenieIOgranichenieRoditelskihPravClient() {
     {
       title: 'Представительство в суде',
       subtitle: 'Участие юриста в суде первой инстанции.',
-      price: 'от 40 000 ₽',
+      price: 'от 50 000 ₽',
       priceUnit: 'до 3 судебных заседаний',
       features: [
         { name: 'участие в предварительных заседаниях', value: '' },
         { name: 'участие в основных заседаниях', value: '' },
         { name: 'представление позиции клиента', value: '' }
       ],
-      exclusions: 'Иск, запросы и другие документы не входят. Последующее заседание — от 10 000 ₽.',
+      exclusions: 'Иск, запросы и другие документы не входят. Последующее заседание — от 15 000 ₽.',
       buttonText: 'Обсудить ведение дела',
       buttonHref: '#form'
     }

@@ -660,7 +660,7 @@ export default function IspolnitelnoeClient() {
           },
           {
             title: 'Представительство в ФССП',
-            price: '15 000 ₽',
+            price: '20 000 ₽',
             priceUnit: 'за участие до 4 часов',
             popular: false,
             features: [

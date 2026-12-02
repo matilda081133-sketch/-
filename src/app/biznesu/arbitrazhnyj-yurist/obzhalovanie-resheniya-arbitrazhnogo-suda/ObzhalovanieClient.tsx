@@ -254,7 +254,7 @@ export default function ObzhalovanieClient() {
         {
           title: 'Анализ решения и материалов',
           subtitle: 'Правовой анализ принятого судебного акта и материалов дела для оценки перспектив обжалования',
-          price: 'от 30 000 ₽',
+          price: 'от 35 000 ₽',
           priceUnit: 'за анализ',
           popular: false,
           features: [
@@ -270,7 +270,7 @@ export default function ObzhalovanieClient() {
         {
           title: 'Апелляционная жалоба',
           subtitle: 'Подготовка мотивированной апелляционной жалобы на решение суда первой инстанции',
-          price: 'от 30 000 ₽',
+          price: 'от 35 000 ₽',
           priceUnit: 'за документ',
           popular: false,
           features: [
@@ -302,7 +302,7 @@ export default function ObzhalovanieClient() {
         {
           title: 'Участие в апелляции',
           subtitle: 'Судебное представительство в заседании арбитражного апелляционного суда',
-          price: 'от 35 000 ₽',
+          price: 'от 40 000 ₽',
           priceUnit: 'за день участия',
           popular: false,
           features: [
@@ -318,7 +318,7 @@ export default function ObzhalovanieClient() {
         {
           title: 'Участие в кассации',
           subtitle: 'Судебное представительство в заседании арбитражного суда кассационной инстанции',
-          price: 'от 50 000 ₽',
+          price: 'от 60 000 ₽',
           priceUnit: 'за день участия',
           popular: false,
           features: [
@@ -340,7 +340,7 @@ export default function ObzhalovanieClient() {
         {
           title: 'Анализ решения и материалов',
           subtitle: 'Правовой анализ принятого судебного акта и жалобы оппонента для защиты позиции',
-          price: 'от 30 000 ₽',
+          price: 'от 35 000 ₽',
           priceUnit: 'за анализ',
           popular: false,
           features: [
@@ -356,7 +356,7 @@ export default function ObzhalovanieClient() {
         {
           title: 'Отзыв на апелляционную жалобу',
           subtitle: 'Подготовка мотивированного отзыва на апелляционную жалобу для оставления решения в силе',
-          price: 'от 30 000 ₽',
+          price: 'от 35 000 ₽',
           priceUnit: 'за документ',
           popular: false,
           features: [
@@ -388,7 +388,7 @@ export default function ObzhalovanieClient() {
         {
           title: 'Участие в апелляции',
           subtitle: 'Судебное представительство в 19 ААС в защиту принятого судебного акта',
-          price: 'от 35 000 ₽',
+          price: 'от 40 000 ₽',
           priceUnit: 'за день участия',
           popular: false,
           features: [
@@ -404,7 +404,7 @@ export default function ObzhalovanieClient() {
         {
           title: 'Участие в кассации',
           subtitle: 'Судебное представительство в АС ЦО в защиту постановлений судов',
-          price: 'от 50 000 ₽',
+          price: 'от 60 000 ₽',
           priceUnit: 'за день участия',
           popular: false,
           features: [

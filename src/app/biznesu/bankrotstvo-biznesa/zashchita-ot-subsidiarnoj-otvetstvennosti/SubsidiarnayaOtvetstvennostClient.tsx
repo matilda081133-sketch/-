@@ -155,7 +155,7 @@ export default function SubsidiarnayaOtvetstvennostClient() {
     },
     {
       title: 'Анализ заявления и материалов',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -169,7 +169,7 @@ export default function SubsidiarnayaOtvetstvennostClient() {
     },
     {
       title: 'Возражения на заявление',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -182,12 +182,12 @@ export default function SubsidiarnayaOtvetstvennostClient() {
     },
     {
       title: 'Представительство КДЛ в суде',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [
         'До 3 заседаний первой инстанции по обособленному спору',
-        'Следующее заседание — от 15 000 ₽'
+        'Следующее заседание — от 20 000 ₽'
       ],
       exclusions: 'Жалобы отдельно',
       buttonText: 'Поручить защиту',
@@ -195,13 +195,13 @@ export default function SubsidiarnayaOtvetstvennostClient() {
     },
     {
       title: 'Апелляционная жалоба или отзыв',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
         'Один документ по судебному акту'
       ],
-      exclusions: 'Участие в апелляции отдельно от 35 000 ₽ за день',
+      exclusions: 'Участие в апелляции отдельно от 40 000 ₽ за день',
       buttonText: 'Обсудить обжалование',
       buttonHref: '#form'
     }

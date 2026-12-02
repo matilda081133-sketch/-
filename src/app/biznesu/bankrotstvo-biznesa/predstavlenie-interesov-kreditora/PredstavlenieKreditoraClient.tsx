@@ -142,7 +142,7 @@ export default function PredstavlenieKreditoraClient() {
     },
     {
       title: 'Анализ позиции кредитора',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -155,7 +155,7 @@ export default function PredstavlenieKreditoraClient() {
     },
     {
       title: 'Заявление кредитора',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -168,12 +168,12 @@ export default function PredstavlenieKreditoraClient() {
     },
     {
       title: 'Представительство в суде',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [
         'До 3 заседаний первой инстанции по одному вопросу',
-        'Последующее заседание — от 15 000 ₽'
+        'Последующее заседание — от 20 000 ₽'
       ],
       exclusions: 'Собрания кредиторов не включены',
       buttonText: 'Поручить представительство',

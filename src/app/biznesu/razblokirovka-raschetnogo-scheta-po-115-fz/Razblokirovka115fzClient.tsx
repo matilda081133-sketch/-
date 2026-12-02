@@ -202,7 +202,7 @@ export default function Razblokirovka115fzClient() {
     },
     {
       title: 'Иск или заявление в арбитражный суд',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -215,12 +215,12 @@ export default function Razblokirovka115fzClient() {
     },
     {
       title: 'Представительство в первой инстанции',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [
         'До 3 заседаний по одному делу, включая предварительные',
-        'Следующее заседание — от 15 000 ₽'
+        'Следующее заседание — от 20 000 ₽'
       ],
       exclusions: 'Письменные документы, обжалование и исполнение отдельно',
       buttonText: 'Поручить судебный спор',

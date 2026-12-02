@@ -185,7 +185,7 @@ export default function SoprovozhdenieProverokClient() {
     },
     {
       title: 'Участие юриста в инспекции',
-      price: '15 000 ₽',
+      price: '20 000 ₽',
       priceUnit: 'до 4 часов',
       popular: false,
       features: [

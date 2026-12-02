@@ -140,7 +140,7 @@ export default function ZashchitaKontrolyaClient() {
     {
       title: 'Анализ документов конфликта',
       subtitle: 'Правовая оценка решений, устава, протоколов и доказательств по согласованному объёму',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -172,7 +172,7 @@ export default function ZashchitaKontrolyaClient() {
     {
       title: 'Ходатайство об обеспечении',
       subtitle: 'Один процессуальный документ об обеспечительных мерах в арбитражный суд',
-      price: 'от 7 000 ₽',
+      price: 'от 8 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -188,7 +188,7 @@ export default function ZashchitaKontrolyaClient() {
     {
       title: 'Иск о восстановлении прав',
       subtitle: 'Исковое заявление в арбитражный суд о признании решений недействительными',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -197,7 +197,7 @@ export default function ZashchitaKontrolyaClient() {
         'Расчёт государственной пошлины и подготовка доказательств',
         'Формирование позиции для судебного процесса'
       ],
-      exclusions: 'Судебное представительство оплачивается отдельно от 50 000 ₽',
+      exclusions: 'Судебное представительство оплачивается отдельно от 65 000 ₽',
       buttonText: 'Подготовить иск',
       buttonHref: '#form'
     }

@@ -140,7 +140,7 @@ export default function KorporativnyeSporyClient() {
     {
       title: 'Анализ корпоративного спора',
       subtitle: 'Правовой анализ представленных документов, корпоративной истории и позиции оппонента',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -156,7 +156,7 @@ export default function KorporativnyeSporyClient() {
     {
       title: 'Переговоры участников',
       subtitle: 'Участие юриста в переговорном процессе между участниками для урегулирования конфликта',
-      price: '15 000 ₽',
+      price: '20 000 ₽',
       priceUnit: 'до 4 часов',
       popular: false,
       features: [
@@ -172,7 +172,7 @@ export default function KorporativnyeSporyClient() {
     {
       title: 'Иск по корпоративному спору',
       subtitle: 'Подготовка мотивированного искового заявления в арбитражный суд по корпоративному спору',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -181,14 +181,14 @@ export default function KorporativnyeSporyClient() {
         'Подготовка правового обоснования для суда',
         'Расчёт государственной пошлины'
       ],
-      exclusions: 'Ходатайства (от 7 000 ₽), подача документов и участие в суде — отдельно',
+      exclusions: 'Ходатайства (от 8 000 ₽), подача документов и участие в суде — отдельно',
       buttonText: 'Подготовить иск',
       buttonHref: '#form'
     },
     {
       title: 'Представительство в суде',
       subtitle: 'Судебное участие в заседаниях арбитражного суда первой инстанции в согласованном объёме',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [
@@ -197,7 +197,7 @@ export default function KorporativnyeSporyClient() {
         'Очное или онлайн-отстаивание позиции в суде',
         'Протокольная фиксация пояснений и ходатайств'
       ],
-      exclusions: 'Иск и процессуальные документы отдельно; следующее заседание — от 15 000 ₽',
+      exclusions: 'Иск и процессуальные документы отдельно; следующее заседание — от 20 000 ₽',
       buttonText: 'Поручить защиту',
       buttonHref: '#form'
     }

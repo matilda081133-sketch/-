@@ -1015,7 +1015,7 @@ export default function ZhilishchnyjYuristClient() {
               title: 'Исковое заявление по жилищному спору',
               subtitle: 'Процессуальный документ',
               popular: false,
-              price: 'от 10 000 ₽',
+              price: 'от 15 000 ₽',
               priceUnit: 'один иск при выбранном исковом порядке',
               hideOnMobile: true,
               features: [
@@ -1031,7 +1031,7 @@ export default function ZhilishchnyjYuristClient() {
               title: 'Представительство в суде первой инстанции',
               subtitle: 'Судебная защита до трёх заседаний',
               popular: false,
-              price: 'от 40 000 ₽',
+              price: 'от 50 000 ₽',
               priceUnit: 'до 3 заседаний, включая предварительные',
               hideOnMobile: true,
               features: [
@@ -1039,7 +1039,7 @@ export default function ZhilishchnyjYuristClient() {
                 { name: 'Заявление ходатайств, приобщение доказательств и допрос свидетелей', value: '' },
                 { name: 'Защита интересов клиента до вынесения решения судом', value: '' }
               ],
-              exclusions: 'Каждое последующее заседание — от 10 000 ₽; составление письменных документов отдельно',
+              exclusions: 'Каждое последующее заседание — от 15 000 ₽; составление письменных документов отдельно',
               buttonText: 'Обсудить представительство',
               buttonHref: '#form'
             }
@@ -1048,7 +1048,7 @@ export default function ZhilishchnyjYuristClient() {
           mobileNote={
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
               <div style={{ fontSize: '15px', fontWeight: 600, color: 'var(--color-deep-blue)', lineHeight: 1.4 }}>
-                Если спор уже в суде: иск от 10 000 ₽, участие до трёх заседаний от 40 000 ₽
+                Если спор уже в суде: иск от 15 000 ₽, участие до трёх заседаний от 50 000 ₽
               </div>
               <div style={{ fontSize: '13px', color: 'var(--color-text-secondary)', lineHeight: 1.4 }}>
                 Судебные действия оплачиваются отдельно. Подготовим исковое заявление или обеспечим защиту интересов в суде первой инстанции.

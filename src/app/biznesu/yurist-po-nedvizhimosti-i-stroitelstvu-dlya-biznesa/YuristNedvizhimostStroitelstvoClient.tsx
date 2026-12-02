@@ -258,7 +258,7 @@ export default function YuristNedvizhimostStroitelstvoClient() {
     },
     {
       title: 'Правовой анализ коммерческого спора',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [

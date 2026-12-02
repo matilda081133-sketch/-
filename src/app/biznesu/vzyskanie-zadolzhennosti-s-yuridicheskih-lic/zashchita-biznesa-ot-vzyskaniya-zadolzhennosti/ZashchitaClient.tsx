@@ -418,7 +418,7 @@ export default function ZashchitaClient() {
     {
       title: 'Анализ требований кредитора',
       subtitle: 'Изучение оснований долга, проверка расчёта и оценка позиции защиты компании',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -450,7 +450,7 @@ export default function ZashchitaClient() {
     {
       title: 'Отзыв на иск',
       subtitle: 'Один мотивированный отзыв с доводами против суммы долга, неустойки и штрафов',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -466,7 +466,7 @@ export default function ZashchitaClient() {
     {
       title: 'Представительство ответчика',
       subtitle: 'Судебное участие в заседаниях первой инстанции в согласованном объёме',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [
@@ -475,7 +475,7 @@ export default function ZashchitaClient() {
         'Очное или дистанционное отстаивание возражений',
         'Протокольная фиксация позиции защиты в суде'
       ],
-      exclusions: 'Отзыв и процессуальные документы отдельно; следующее заседание — от 15 000 ₽',
+      exclusions: 'Отзыв и процессуальные документы отдельно; следующее заседание — от 20 000 ₽',
       buttonText: 'Поручить защиту',
       buttonHref: '#form'
     }

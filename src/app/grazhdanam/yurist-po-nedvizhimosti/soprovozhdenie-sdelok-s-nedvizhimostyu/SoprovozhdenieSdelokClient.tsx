@@ -129,7 +129,7 @@ export default function SoprovozhdenieSdelokClient() {
       title: 'Подготовка типового договора',
       subtitle: 'Составление проекта договора купли-продажи или дарения',
       popular: false,
-      price: 'от 10 000 ₽',
+      price: 'от 15 000 ₽',
       priceUnit: 'один типовой договор',
       features: [
         { name: 'Составление типового договора под параметры вашей сделки', value: '✓' },

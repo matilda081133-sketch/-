@@ -183,7 +183,7 @@ export default function ObzhalovanieUpravlyayushchegoClient() {
     },
     {
       title: 'Анализ действий управляющего',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -196,7 +196,7 @@ export default function ObzhalovanieUpravlyayushchegoClient() {
     },
     {
       title: 'Жалоба в арбитражный суд',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -222,7 +222,7 @@ export default function ObzhalovanieUpravlyayushchegoClient() {
     },
     {
       title: 'Представительство по жалобе',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [

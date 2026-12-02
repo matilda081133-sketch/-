@@ -101,7 +101,7 @@ export default function BrachnyjDogovorClient() {
     {
       title: 'Изменение проекта договора',
       subtitle: 'Анализ и внесение правок в существующий текст.',
-      price: 'от 15 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за один документ',
       features: [
         { name: 'анализ проекта договора', value: '' },

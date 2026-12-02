@@ -75,7 +75,7 @@ export default function RazdelNasledstvaMezhduNaslednikamiClient() {
       title: 'Участие юриста в переговорах наследников',
       subtitle: 'Согласование долей и компенсаций',
       popular: false,
-      price: '15 000 ₽',
+      price: '20 000 ₽',
       priceUnit: 'до 4 часов участия',
       features: [
         { name: 'Участие адвоката в очных или дистанционных переговорах со сторонами', value: '' },
@@ -105,7 +105,7 @@ export default function RazdelNasledstvaMezhduNaslednikamiClient() {
       title: 'Подготовка иска о разделе наследства',
       subtitle: 'Судебный порядок раздела',
       popular: false,
-      price: 'от 10 000 ₽',
+      price: 'от 15 000 ₽',
       priceUnit: 'один иск по установленным требованиям',
       features: [
         { name: 'Составление искового заявления о выделе долей или выплате компенсации', value: '' },
@@ -120,14 +120,14 @@ export default function RazdelNasledstvaMezhduNaslednikamiClient() {
       title: 'Представительство в суде первой инстанции',
       subtitle: 'Судебный раздел имущества',
       popular: false,
-      price: 'от 40 000 ₽',
+      price: 'от 50 000 ₽',
       priceUnit: 'до 3 заседаний, включая предварительные',
       features: [
         { name: 'Участие адвоката во всех заседаниях суда первой инстанции', value: '' },
         { name: 'Защита преимущественного права на неделимое имущество и бизнес-активы', value: '' },
         { name: 'Контроль назначения судебной оценки и получение решения суда', value: '' }
       ],
-      exclusions: 'Последующее заседание сверх включённых трёх — от 10 000 ₽; судебная оценка оплачивается отдельно',
+      exclusions: 'Последующее заседание сверх включённых трёх — от 15 000 ₽; судебная оценка оплачивается отдельно',
       buttonText: 'Заказать ведение дела',
       buttonHref: '#form'
     }

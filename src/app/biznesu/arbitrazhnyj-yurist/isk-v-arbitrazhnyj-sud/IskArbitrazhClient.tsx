@@ -273,7 +273,7 @@ export default function IskArbitrazhClient() {
     {
       title: 'Анализ материалов спора',
       subtitle: 'Самостоятельный детальный правовой аудит документов при сложном или нестандартном споре',
-      price: 'от 30 000 ₽',
+      price: 'от 35 000 ₽',
       priceUnit: 'за анализ',
       popular: false,
       features: [
@@ -289,7 +289,7 @@ export default function IskArbitrazhClient() {
     {
       title: 'Исковое заявление',
       subtitle: 'Подготовка мотивированного искового заявления со структурой приложений из материалов клиента',
-      price: 'от 20 000 ₽',
+      price: 'от 25 000 ₽',
       priceUnit: 'за документ',
       popular: false,
       features: [
@@ -298,7 +298,7 @@ export default function IskArbitrazhClient() {
         'Расчёт взыскиваемых сумм и государственной пошлины',
         'Формирование реестра доказательств и приложений'
       ],
-      exclusions: 'Претензия, обеспечительные меры (от 7 000 ₽), подача и суд — отдельно',
+      exclusions: 'Претензия, обеспечительные меры (от 8 000 ₽), подача и суд — отдельно',
       buttonText: 'Составить иск',
       buttonHref: '#form'
     },
@@ -321,7 +321,7 @@ export default function IskArbitrazhClient() {
     {
       title: 'Представительство в суде',
       subtitle: 'Участие в заседаниях арбитражного суда первой инстанции в согласованном объёме',
-      price: 'от 50 000 ₽',
+      price: 'от 65 000 ₽',
       priceUnit: 'до 3 заседаний',
       popular: false,
       features: [

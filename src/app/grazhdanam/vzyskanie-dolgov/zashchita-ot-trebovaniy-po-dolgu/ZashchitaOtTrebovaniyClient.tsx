@@ -199,7 +199,7 @@ export default function ZashchitaOtTrebovaniyClient() {
       title: 'Возражения на иск',
       subtitle: 'Процессуальный документ в суд первой инстанции',
       popular: false,
-      price: 'от 10 000 ₽',
+      price: 'от 15 000 ₽',
       priceUnit: 'за один процессуальный документ',
       features: [
         { name: 'Подготовка мотивированного отзыва на исковое заявление', value: 'Включено' },
@@ -215,7 +215,7 @@ export default function ZashchitaOtTrebovaniyClient() {
       title: 'Представительство в суде',
       subtitle: 'Защита ответчика в суде первой инстанции',
       popular: false,
-      price: 'от 40 000 ₽',
+      price: 'от 50 000 ₽',
       priceUnit: 'до 3 судебных заседаний',
       features: [
         { name: 'Участие юриста в заседаниях суда первой инстанции (до 3 заседаний)', value: 'Включено' },
@@ -223,7 +223,7 @@ export default function ZashchitaOtTrebovaniyClient() {
         { name: 'Противодействие обеспечительным мерам и доводам истца', value: 'Включено' },
         { name: 'Получение судебного акта и подготовка отчёта доверителю', value: 'Включено' }
       ],
-      exclusions: 'Письменные процессуальные документы оплачиваются отдельно. Каждое заседание сверх включённых трёх — от 10 000 ₽.',
+      exclusions: 'Письменные процессуальные документы оплачиваются отдельно. Каждое заседание сверх включённых трёх — от 15 000 ₽.',
       buttonText: 'Обсудить защиту',
       buttonHref: '#defense-form'
     }
@@ -916,7 +916,7 @@ export default function ZashchitaOtTrebovaniyClient() {
                 <strong>Судебный приказ:</strong> если получен судебный приказ, перейдите в профильный раздел <a href="/grazhdanam/kreditnyj-yurist/otmena-sudebnogo-prikaza/" style={{ color: 'var(--color-primary)', textDecoration: 'underline' }}>отмена судебного приказа</a> (срок подачи возражений — 10 дней).
               </div>
               <div style={{ fontSize: '14px', color: 'var(--color-deep-blue)', lineHeight: 1.5 }}>
-                <strong>Апелляция и переговоры (рассчитываются индивидуально):</strong> апелляционная жалоба — от 20 000 ₽ за документ; участие в апелляции — от 30 000 ₽ за день; переговоры об урегулировании спора — от 15 000 ₽ (до 4 часов). <a href="#defense-form" style={{ color: 'var(--color-primary)', fontWeight: 600, textDecoration: 'underline' }}>Рассчитать стоимость →</a>
+                <strong>Апелляция и переговоры (рассчитываются индивидуально):</strong> апелляционная жалоба — от 20 000 ₽ за документ; участие в апелляции — от 30 000 ₽ за день; переговоры об урегулировании спора — 20 000 ₽ (до 4 часов). <a href="#defense-form" style={{ color: 'var(--color-primary)', fontWeight: 600, textDecoration: 'underline' }}>Рассчитать стоимость →</a>
               </div>
             </div>
             <span style={{ display: 'block', fontSize: '13.5px', color: 'var(--color-text-secondary)' }}>

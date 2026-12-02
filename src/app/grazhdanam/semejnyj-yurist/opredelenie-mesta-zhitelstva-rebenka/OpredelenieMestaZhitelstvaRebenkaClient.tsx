@@ -87,7 +87,7 @@ export default function OpredelenieMestaZhitelstvaRebenkaClient() {
     {
       title: 'Иск об определении места жительства ребёнка',
       subtitle: 'Подготовка одного искового заявления.',
-      price: 'от 10 000 ₽',
+      price: 'от 15 000 ₽',
       priceUnit: 'за один документ',
       features: [
         { name: 'подготовка искового заявления', value: '' },
@@ -101,14 +101,14 @@ export default function OpredelenieMestaZhitelstvaRebenkaClient() {
     {
       title: 'Представительство в споре о ребёнке',
       subtitle: 'Участие юриста в суде первой инстанции.',
-      price: 'от 40 000 ₽',
+      price: 'от 50 000 ₽',
       priceUnit: 'до 3 судебных заседаний',
       features: [
         { name: 'участие в предварительных заседаниях', value: '' },
         { name: 'участие в основных заседаниях', value: '' },
         { name: 'представление позиции клиента', value: '' }
       ],
-      exclusions: 'Иск, экспертизы и другие документы не входят. Последующее заседание — от 10 000 ₽.',
+      exclusions: 'Иск, экспертизы и другие документы не входят. Последующее заседание — от 15 000 ₽.',
       buttonText: 'Обсудить ведение дела',
       buttonHref: '#form'
     }

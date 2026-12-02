@@ -291,7 +291,7 @@ export default function IspolnitelnoeGrazhdanamClient() {
         {
           title: 'Участие юриста в ФССП',
           subtitle: 'Очное взаимодействие с судебным приставом',
-          price: '15 000 ₽',
+          price: '20 000 ₽',
           priceUnit: 'до 4 часов',
           popular: false,
           features: [
@@ -362,7 +362,7 @@ export default function IspolnitelnoeGrazhdanamClient() {
         {
           title: 'Участие юриста в ФССП',
           subtitle: 'Очное взаимодействие с приставом-исполнителем',
-          price: '15 000 ₽',
+          price: '20 000 ₽',
           priceUnit: 'до 4 часов',
           popular: false,
           features: [
