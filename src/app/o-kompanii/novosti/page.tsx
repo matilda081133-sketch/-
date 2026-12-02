@@ -197,6 +197,11 @@ export default function CompanyNewsListPage() {
                     key={article.id}
                     href={`/o-kompanii/novosti/${article.slug}/`}
                     className="news-card-link"
+                    style={{
+                      borderTop: !article.coverImage
+                        ? '3px solid var(--color-gold)'
+                        : undefined,
+                    }}
                   >
                     {article.coverImage && (
                       <div className="news-card-cover-wrap">
@@ -297,12 +302,11 @@ export default function CompanyNewsListPage() {
               display: grid;
               grid-template-columns: repeat(3, minmax(0, 1fr));
               gap: 28px;
-              align-items: stretch;
+              align-items: start;
             }
             .news-card-link {
               display: flex;
               flex-direction: column;
-              height: 100%;
               background: var(--color-white);
               border: 1px solid rgba(23, 50, 77, 0.12);
               box-shadow: 0 4px 16px rgba(16, 39, 59, 0.05);

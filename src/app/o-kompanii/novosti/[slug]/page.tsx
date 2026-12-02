@@ -15,6 +15,7 @@ import {
   NewsEventArchiveNotice,
   NewsBookingActionBlock,
 } from '@/components/NewsEventState';
+import NewsImageGallery from '@/components/NewsImageGallery';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -144,6 +145,10 @@ export default async function NewsArticlePage({ params }: PageProps) {
 
   if (ogImgPath) {
     jsonLdArticle.image = [`https://dejure-help.ru${ogImgPath}`];
+  } else if (article.gallery && article.gallery.length > 0) {
+    jsonLdArticle.image = article.gallery.map(
+      (img) => `https://dejure-help.ru${img.src}`
+    );
   }
 
   const jsonLd = {
@@ -446,6 +451,11 @@ export default async function NewsArticlePage({ params }: PageProps) {
                   </section>
                 ))}
               </div>
+
+              {/* Благодарственные письма и фотоотчёт (если задана галерея) */}
+              {article.gallery && article.gallery.length > 0 && (
+                <NewsImageGallery images={article.gallery} />
+              )}
 
               {/* 7. Блок записи (активен до окончания акции) */}
               {article.booking && article.booking.enabled && (

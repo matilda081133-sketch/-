@@ -33,6 +33,13 @@ export interface NewsEventBooking {
   archiveCardBadgeText?: string;
 }
 
+export interface NewsGalleryImage {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+}
+
 export interface NewsItem {
   id: string;
   slug: string;
@@ -57,6 +64,7 @@ export interface NewsItem {
   ogImage?: string;
   coverAlt?: string;
   sections: NewsSection[];
+  gallery?: NewsGalleryImage[];
   booking?: NewsEventBooking;
   seo: {
     title: string;
@@ -92,6 +100,45 @@ export function formatNewsDateRu(isoDate: string): string {
 }
 
 export const newsItems: NewsItem[] = [
+  {
+    id: 'podderzhka-bokserskogo-kluba-dobrynya',
+    slug: 'podderzhka-bokserskogo-kluba-dobrynya',
+    status: 'published',
+    title: '«Де-Юре» помогла детскому боксёрскому клубу «Добрыня» с покупкой инвентаря',
+    breadcrumbTitle: 'Поддержка клуба «Добрыня»',
+    publishedAt: '2026-12-02T14:00:00+03:00',
+    modifiedAt: '2026-12-02T14:00:00+03:00',
+    lead: 'Аркадий Бобкин и Владимир Писаренко помогли детскому боксёрскому клубу «Добрыня» приобрести спортивный инвентарь для тренировок.',
+    excerpt:
+      'Аркадий Бобкин и Владимир Писаренко помогли клубу приобрести спортивный инвентарь для детских тренировок.',
+    sections: [
+      {
+        paragraphs: [
+          'В благодарственных письмах от 25 ноября 2026 года председатель клуба А. В. Полетаев отметил их вклад в развитие бокса в Липецкой области и поддержку детского спорта.',
+          'Благодарим «Добрыню» за тёплые слова. Желаем юным боксёрам успехов на тренировках и соревнованиях, а их тренерам — радости за достижения воспитанников.',
+        ],
+      },
+    ],
+    gallery: [
+      {
+        src: '/images/news/dobrynya-blagodarnost-bobkin.jpg',
+        alt: 'Благодарственное письмо клуба «Добрыня» Аркадию Бобкину',
+        width: 892,
+        height: 1252,
+      },
+      {
+        src: '/images/news/dobrynya-blagodarnost-pisarenko.jpg',
+        alt: 'Благодарственное письмо клуба «Добрыня» Владимиру Писаренко',
+        width: 892,
+        height: 1252,
+      },
+    ],
+    seo: {
+      title: '«Де-Юре» поддержала детский боксёрский клуб «Добрыня»',
+      description:
+        'Аркадий Бобкин и Владимир Писаренко помогли детскому боксёрскому клубу «Добрыня» приобрести спортивный инвентарь.',
+    },
+  },
   {
     id: 'den-pravovoy-pomoshchi-detyam-2026',
     slug: 'den-pravovoy-pomoshchi-detyam-2026',
