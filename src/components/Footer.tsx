@@ -239,6 +239,11 @@ export default function Footer() {
 
         </div>
 
+        {/* Оговорка о ценах */}
+        <p className="footer-price-disclaimer">
+          Информация о ценах на сайте носит справочный характер и не является публичной офертой. Объём и стоимость услуг согласовываются до начала работы и фиксируются в договоре.
+        </p>
+
         {/* Нижний юридический блок */}
         <div className="footer-bottom-grid">
           <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
@@ -308,6 +313,13 @@ export default function Footer() {
           gap: 40px;
           color: rgba(255,255,255,0.5);
           font-size: 13px;
+        }
+        .footer-price-disclaimer {
+          margin: 0 0 18px 0;
+          color: rgba(255, 255, 255, 0.5);
+          font-size: 13px;
+          font-weight: 400;
+          line-height: 1.55;
         }
         .footer-pay-btn {
           display: inline-flex;
@@ -385,6 +397,11 @@ export default function Footer() {
           .footer-bottom-grid {
             grid-template-columns: 1fr !important;
             gap: 20px !important;
+          }
+          .footer-price-disclaimer {
+            margin: 0 0 16px 0;
+            font-size: 13px;
+            line-height: 1.55;
           }
           .footer-pay-btn {
           display: inline-flex;
