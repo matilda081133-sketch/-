@@ -292,7 +292,7 @@ export default function DogovornyeSporyClient() {
   const pricingTiers: PricingTier[] = [
     {
       title: 'Оценка позиции',
-      price: 'ХХХ ₽',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Анализ согласованного комплекта; консультация или заключение; возможные сценарии и следующий шаг.',
       buttonText: 'Оценить спор',
       buttonHref: '#form',
@@ -306,7 +306,7 @@ export default function DogovornyeSporyClient() {
     },
     {
       title: 'Претензионная работа',
-      price: 'от ХХХ ₽',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Претензия или ответ, правовая позиция, расчёт в согласованном объёме; переговоры — если включены.',
       buttonText: 'Обсудить претензию',
       buttonHref: '#form',
@@ -320,7 +320,7 @@ export default function DogovornyeSporyClient() {
     },
     {
       title: 'Ведение первой инстанции',
-      price: 'от ХХХ ₽',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Подготовка позиции и процессуальных документов, представительство в согласованном числе заседаний.',
       buttonText: 'Обсудить ведение дела',
       buttonHref: '#form',
@@ -334,7 +334,7 @@ export default function DogovornyeSporyClient() {
     },
     {
       title: 'Апелляция, кассация, исполнение',
-      price: 'по оценке',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Отдельный этап после анализа материалов и судебного акта; состав фиксируется в задании.',
       buttonText: 'Передать материалы',
       buttonHref: '#form',

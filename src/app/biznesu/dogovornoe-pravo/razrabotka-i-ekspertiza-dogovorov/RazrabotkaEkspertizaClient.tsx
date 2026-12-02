@@ -309,7 +309,7 @@ export default function RazrabotkaEkspertizaClient() {
   const pricingTiers: PricingTier[] = [
     {
       title: 'Консультация по условиям договора',
-      price: 'ХХХ ₽',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Разбор проекта, обстоятельств сделки, рисков и рекомендаций по согласованию.',
       buttonText: 'Записаться на консультацию',
       buttonHref: '#form',
@@ -323,7 +323,7 @@ export default function RazrabotkaEkspertizaClient() {
     },
     {
       title: 'Правовая экспертиза с правками',
-      price: 'от ХХХ ₽',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Анализ проекта контрагента с таблицей рисков и подготовкой протокола разногласий.',
       buttonText: 'Заказать экспертизу договора',
       buttonHref: '#form',
@@ -338,7 +338,7 @@ export default function RazrabotkaEkspertizaClient() {
     },
     {
       title: 'Разработка договора под ключ',
-      price: 'от ХХХ ₽',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Создание индивидуального договора под вашу бизнес-модель и документооборот.',
       buttonText: 'Заказать разработку договора',
       buttonHref: '#form',

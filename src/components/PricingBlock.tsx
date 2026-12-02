@@ -461,11 +461,22 @@ export default function PricingBlock({
           <h3 style={{ fontSize: isDense ? '16.5px' : isFour ? '18px' : isThree ? '20px' : '22px', margin: '0 0 8px 0', color: 'inherit', textAlign: 'center', lineHeight: 1.3 }}>{tier.title}</h3>
           <p style={{ fontSize: isDense ? '12.5px' : '14px', opacity: 0.8, margin: 0, textAlign: 'center', lineHeight: 1.45 }}>{tier.subtitle}</p>
           
-          {tier.price && (
-            <div style={{ fontSize: isDense ? '22px' : '28px', fontFamily: 'var(--font-serif)', fontWeight: 'bold', marginTop: 'auto', textAlign: 'center' }}>
-              {tier.price}
-            </div>
-          )}
+          {tier.price && (() => {
+            const isLongTextPrice = !numericPrice && String(tier.price).length > 14;
+            return (
+              <div style={{
+                fontSize: isLongTextPrice ? (isDense ? '16px' : isFour ? '17px' : '20px') : (isDense ? '22px' : '28px'),
+                lineHeight: isLongTextPrice ? 1.25 : 1.2,
+                fontFamily: 'var(--font-serif)',
+                fontWeight: 'bold',
+                marginTop: 'auto',
+                textAlign: 'center',
+                overflowWrap: 'break-word'
+              }}>
+                {tier.price}
+              </div>
+            );
+          })()}
           {tier.priceUnit && (
             <div style={{ fontSize: '13px', opacity: 0.7, textAlign: 'center', marginTop: '4px', lineHeight: 1.3 }}>
               {tier.priceUnit}
@@ -1023,7 +1034,7 @@ export default function PricingBlock({
           display: none;
         }
         @media (max-width: 767px) {
-          .pricing-grid-container, .pricing-grid-5, .pricing-grid-4, .pricing-grid-3, .pricing-grid-2, .pricing-grid-2x2 {
+          .pricing-grid-container, .pricing-grid-6, .pricing-grid-5, .pricing-grid-4, .pricing-grid-3, .pricing-grid-2, .pricing-grid-2x2 {
             grid-template-columns: 1fr !important;
             gap: 20px !important;
           }

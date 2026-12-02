@@ -178,7 +178,7 @@ export default function SporyPostavkaClient() {
   const pricingTiers: PricingTier[] = [
     {
       title: 'Оценка позиции',
-      price: 'ХХХ ₽',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Анализ согласованного комплекта и спорных партий; консультация или заключение; сценарии и следующий шаг.',
       buttonText: 'Оценить спор',
       buttonHref: '#form',
@@ -192,7 +192,7 @@ export default function SporyPostavkaClient() {
     },
     {
       title: 'Претензионная работа',
-      price: 'от ХХХ ₽',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Претензия или ответ, правовая позиция, расчёт в согласованном объёме; переговоры — если включены.',
       buttonText: 'Обсудить претензию',
       buttonHref: '#form',
@@ -206,7 +206,7 @@ export default function SporyPostavkaClient() {
     },
     {
       title: 'Ведение первой инстанции',
-      price: 'от ХХХ ₽',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Подготовка позиции и процессуальных документов, представительство в согласованном числе заседаний.',
       buttonText: 'Обсудить ведение дела',
       buttonHref: '#form',
@@ -220,7 +220,7 @@ export default function SporyPostavkaClient() {
     },
     {
       title: 'Апелляция, кассация, исполнение',
-      price: 'по оценке',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Отдельный этап после анализа материалов и судебного акта; состав фиксируется в задании.',
       buttonText: 'Передать материалы',
       buttonHref: '#form',

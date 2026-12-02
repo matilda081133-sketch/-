@@ -296,7 +296,7 @@ export default function AuditDogovornojRabotyClient() {
   const pricingTiers: PricingTier[] = [
     {
       title: 'Диагностика одной зоны',
-      price: 'от ХХХ ₽',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Одна согласованная проблема; ограниченная выборка; краткое заключение и список действий.',
       buttonText: 'Обсудить диагностику',
       buttonHref: '#form',
@@ -310,7 +310,7 @@ export default function AuditDogovornojRabotyClient() {
     },
     {
       title: 'Аудит массива договоров',
-      price: 'от ХХХ ₽',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Согласованная выборка договоров и шаблонов; системные наблюдения; риск-карта и рекомендации.',
       buttonText: 'Уточнить стоимость',
       buttonHref: '#form',
@@ -324,7 +324,7 @@ export default function AuditDogovornojRabotyClient() {
     },
     {
       title: 'Комплексный аудит',
-      price: 'от ХХХ ₽',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Документы, процесс и интервью; отчёт, реестр рисков и дорожная карта изменений.',
       buttonText: 'Обсудить аудит',
       buttonHref: '#form',
@@ -338,7 +338,7 @@ export default function AuditDogovornojRabotyClient() {
     },
     {
       title: 'Внедрение изменений',
-      price: 'по оценке',
+      price: 'По индивидуальному расчёту',
       subtitle: 'Отдельный этап после аудита: регламенты, матрицы, формы, шаблоны и контрольные инструменты.',
       buttonText: 'Обсудить следующий этап',
       buttonHref: '#form',
